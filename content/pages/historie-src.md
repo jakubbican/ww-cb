@@ -140,6 +140,10 @@ Ročníky: 2006 · 2007 · 2008 (Teen Cup + ICF Slalom Race, film) · 2009 · 20
 
 Pracovní seznam pramenů – na webu se nezobrazuje. Krátký seznam „Prameny“ pod stránkou je v hlavičce souboru (`prameny`).
 
+Interní zdroje v repu (nepublikují se):
+
+- `zdroje/historie-kanoe-cz/` – rešerše archivu výsledků ČSK na [kanoe.cz](https://kanoe.cz/zavody/slalom-sjezd) (skeny 1952–2003, kalendář 1950–2026), 12/2026: `reserse.md` (nálezy, rozpory s webem, co ověřit), `vysledky.csv` (4 612 vytěžených záznamů s odkazem na PDF a stranu), `kalendar.md`, `overeni.md`. Zatím nepřeneseno do textu stránky.
+
 Primární prameny (historie):
 
 - K. Jáša: [Libuška opravdu nebyla vodačka…](https://budejovice.rozhlas.cz/libuska-opravdu-nebyla-vodacka-vzpomina-kanoista-ktery-pomahal-pri-nataceni-9419429), ČRo České Budějovice, 24. 2. 2025; [Natáčení Svatební cesty do Jiljí? Šafránkovou vyděsily myši](https://www.denik.cz/regiony/safrankova-abrham-svatebni-cesta-do-jilji-bocan-pruher-mysi-20250313.html), Deník, 14. 3. 2025.
